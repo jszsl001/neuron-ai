@@ -1,0 +1,70 @@
+{
+  "skills": {
+    "neuron-agent": {
+      "computedHash": "33b5921c6c7ae0ff4f7a901b054e7f0147c11dad013a473a7b448178dfcd3c74",
+      "source": "./skills",
+      "sourceType": "local"
+    },
+    "neuron-evaluation": {
+      "computedHash": "a984472801ea9e063f7901c565367ed59b400a23b860c147c8df393d1917eb56",
+      "source": "./skills",
+      "sourceType": "local"
+    },
+    "neuron-frontend-integration": {
+      "computedHash": "41b1cd17a20c3a7bcc0e0496a6d0dba1677f421bebf169c6e8e3050d67fd3e37",
+      "source": "./skills",
+      "sourceType": "local"
+    },
+    "neuron-laravel-integration": {
+      "computedHash": "d385d9fc42d240a0580f3d69764515a67696deb2d78572e3a4da358da2d65d33",
+      "source": "./skills",
+      "sourceType": "local"
+    },
+    "neuron-monitoring": {
+      "computedHash": "fd16bb319a62205122133127e7ca22e386c349d9f4df4fdab92bf004c219c476",
+      "source": "./skills",
+      "sourceType": "local"
+    },
+    "neuron-rag": {
+      "computedHash": "4896d0954f70a4c005d3eb372a5068f2325a96a56252bc9f0304f3fc8a71595d",
+      "source": "./skills",
+      "sourceType": "local"
+    },
+    "neuron-streaming": {
+      "computedHash": "ce8cab40ea5c660ae2d233a4a03d260e18aa470990ec138603af54ed0ea42289",
+      "source": "./skills",
+      "sourceType": "local"
+    },
+    "neuron-structured-output": {
+      "computedHash": "56b9d6fd42df6a844769b32851cea46191b13798d76c5420c21c8c940d5d253f",
+      "source": "./skills",
+      "sourceType": "local"
+    },
+    "neuron-symfony-integration": {
+      "computedHash": "f0969750e4def6380ba25773ef5aab3eb97e822bdae16bae34126eb8bb2baa3d",
+      "source": "./skills",
+      "sourceType": "local"
+    },
+    "neuron-test": {
+      "computedHash": "df5640aa064a522de7c430c731d61dde0059ddc19792e4f32a23b67fe7295137",
+      "source": "./skills",
+      "sourceType": "local"
+    },
+    "neuron-tool": {
+      "computedHash": "e08acae41b35fb11de0c61e10af86306b4434948ffd17d7780385195744ad5f7",
+      "source": "./skills",
+      "sourceType": "local"
+    },
+    "neuron-tool-approval": {
+      "computedHash": "bca2dad4344ea45a279b5703d03b0f086a07aec745afcc13684f02b1270d24e3",
+      "source": "./skills",
+      "sourceType": "local"
+    },
+    "neuron-workflow": {
+      "computedHash": "d1e825b8b832b46b95f2b2fb6337a8ef1d657c753a8124d0a7415a44d5f56f04",
+      "source": "./skills",
+      "sourceType": "local"
+    }
+  },
+  "version": 2
+}

@@ -18,3 +18,5 @@ DOCS_*
 /packages/streaming/dist/
 /artifacts/
 /review/
+/.agents/
+
